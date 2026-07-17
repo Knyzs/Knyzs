@@ -1,29 +1,27 @@
 # 👨🏻‍💻 Kauan Lima
 
-**`Web Designer & UI/UX Enthusiast`**
+**` Web Designer • UI/UIX Enthusiast • Computer Science Student`**
 
-Me chamo Kauan Lima de Menezes, tenho 20 anos e sou natural de São Paulo. Atualmente, estou cursando Ciencia da Computacao na Universidade Cruzeiro do Sul. Sou apaixonado por tecnologia desde pequeno!
+Olá! Me Chamo **Kauan Lima de Menezes**, tenho 20 anos e sou estudande de **Ciência da Computação** na Univerdidade Cruzeiro do Sul.
 
-<p align="left">
-    </a> 
-    <a href="https://github.com/Knyzs?tab=repositories&sort=stargazers">
-        <img 
-            alt="Total de estrelas" 
-            title="Total de estrelas GitHub" 
-            src="https://custom-icon-badges.demolab.com/github/stars/Knyzs?color=55960c&style=for-the-badge&labelColor=488207&logo=star&label=estrelas"
-        />
-    </a>
-    <a href="https://github.com/Knyzs?tab=followers">
-        <img 
-            alt="Seguidores" 
-            title="Me siga no GitHub" 
-            src="https://custom-icon-badges.demolab.com/github/followers/Knyzs?color=236ad3&labelColor=1155ba&style=for-the-badge&logo=github&label=Seguidores&logoColor=white"
-        />
-    </a>
+Sou apaixonado por tecnologia e tenho um interesse especial em **Web Design**, **UI/UX Design** e **Desenvolvimento Front-End**.
+
+Gosto de transformar ideias em interfaces modernas, intuitivas e funcionais, sempre buscando criar experiências que realmente ajudem as pessoas.
 
 ---
 
-### 🤖 Linguagens e Tecnologias
+### 🚀 Linguagens e Tecnologias
+
+
+<p align="left">
+<img 
+    align="left"
+    alt="Figma"   
+    title="Figma"
+    width="30px"
+    style="padding-right: 10px;"
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg"
+/>
 
 <img 
     align="left" 
@@ -66,42 +64,16 @@ Me chamo Kauan Lima de Menezes, tenho 20 anos e sou natural de São Paulo. Atual
     style="padding-right: 10px;" 
     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" 
 />
-<img 
-    align="left" 
-    alt="Git" 
-    title="Git"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="Python" 
-    title="Python"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" 
-/>
-
-<br/>
-<br/>
-
-### 📊 Estatísticas
-
-<p>
-  <img 
-    align="left" 
-    alt="GitHub Stats" 
-    height="200" 
-    style="padding-right: 10px;" 
-    src="https://github-readme-stats.vercel.app/api?username=Knyzs&show_icons=true&theme=tokyonight&include_all_commits=true&locale=pt-br" 
-  />
-
-<img 
-      align="left" 
-      alt="GitHub Stats" 
-      height="200" 
-      src="https://github-readme-stats.vercel.app/api/top-langs/?username=Knyzs&theme=tokyonight&layout=compact&custom_title=Tecnologias&langs_count=9" 
-  />
-
 </p>
+
+</br>
+</br>
+
+---
+
+### 🌎 Onde me encontrar
+
+
+### [LinkedIn](https://www.linkedin.com/in/kauanlmz/)  /  [Email](mailto:kauanlmenezes@gmail.com)
+
+
