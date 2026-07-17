@@ -1,6 +1,6 @@
 # 👨🏻‍💻 Kauan Lima
 
-**`Web Designer & Front-end Developer`**
+**`Web Designer & UI/UX Enthusiast`**
 
 Me chamo Kauan Lima de Menezes, tenho 20 anos e sou natural de São Paulo. Atualmente, estou cursando Ciencia da Computacao na Universidade Cruzeiro do Sul. Sou apaixonado por tecnologia desde pequeno!
 
