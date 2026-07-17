@@ -8,6 +8,23 @@ Sou apaixonado por tecnologia e tenho um interesse especial em **Web Design**, *
 
 Gosto de transformar ideias em interfaces modernas, intuitivas e funcionais, sempre buscando criar experiências que realmente ajudem as pessoas.
 
+<p align="left">
+    <a href="https://github.com/Knyzs?tab=repositories&sort=stargazers">
+        <img 
+            alt="Total de estrelas" 
+            title="Total de estrelas GitHub" 
+            src="https://custom-icon-badges.demolab.com/github/stars/Knyzs?color=55960c&style=for-the-badge&labelColor=488207&logo=star&label=estrelas"
+        />
+    </a>
+    <a href="https://github.com/Knyzs?tab=followers">
+        <img 
+            alt="Seguidores" 
+            title="Me siga no GitHub" 
+            src="https://custom-icon-badges.demolab.com/github/followers/Knyzs?color=236ad3&labelColor=1155ba&style=for-the-badge&logo=github&label=Seguidores&logoColor=white"
+        />
+    </a>
+</p>
+
 ---
 
 ### 🚀 Linguagens e Tecnologias
